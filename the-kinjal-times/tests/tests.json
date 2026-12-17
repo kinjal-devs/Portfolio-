@@ -1,0 +1,63 @@
+[
+  {
+    "name": "Navigate the newspaper editions",
+    "sanity": true,
+    "viewport": "desktop",
+    "covers": [
+      "multi-page newspaper navigation",
+      "active section state",
+      "front page rendering"
+    ],
+    "description": "Verifies readers can move between the front page, editor profile, projects, notebook and contact editions.",
+    "steps": [
+      "Open the front page",
+      "Select The editor in the newspaper navigation",
+      "Select Project desk, then Notebook, then Write to us",
+      "Return to Front page"
+    ],
+    "expected": "Each selected edition renders its own content and the front page can be reopened."
+  },
+  {
+    "name": "Read a project article",
+    "viewport": "desktop",
+    "covers": ["project archive", "article detail modal", "modal close action"],
+    "description": "Verifies a project story can be opened as a full article and closed to return to the archive.",
+    "steps": [
+      "Open Project desk",
+      "Select Read story for CodeVision",
+      "Read the article detail",
+      "Close the article"
+    ],
+    "expected": "The CodeVision article appears in a dialog and closing it returns to the project list."
+  },
+  {
+    "name": "Search the project archive",
+    "viewport": "desktop",
+    "covers": ["project search", "empty search state"],
+    "description": "Verifies project search filters the archive and gives a helpful empty state for unmatched terms.",
+    "steps": [
+      "Open Project desk",
+      "Search for CodeVision",
+      "Verify the matching story remains",
+      "Search for an unmatched phrase"
+    ],
+    "expected": "Matching stories are filtered and an explanatory empty state appears when no story matches."
+  },
+  {
+    "name": "Use the newspaper on a mobile screen",
+    "viewport": "mobile",
+    "covers": [
+      "responsive mobile layout",
+      "mobile section navigation",
+      "contact interaction"
+    ],
+    "description": "Verifies the newspaper remains readable and its section navigation works at mobile width.",
+    "steps": [
+      "Open the portfolio at mobile width",
+      "Scroll the newspaper navigation if needed",
+      "Open the Notebook edition",
+      "Open Write to us"
+    ],
+    "expected": "The layout reflows into a readable single-column experience and both editions open correctly."
+  }
+]
