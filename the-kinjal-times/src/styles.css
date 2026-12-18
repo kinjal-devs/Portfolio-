@@ -767,8 +767,8 @@ button {
 }
 @media (max-width: 760px) {
   body {
-    padding: 0;
-    background: var(--paper);
+    padding: 14px 10px 24px;
+    background: #11100e;
   }
   .site-shell {
     padding: 20px 20px 24px;
@@ -911,9 +911,8 @@ button {
 }
 body {
   background:
-    radial-gradient(ellipse at 12% 8%, #f7e6d5 0, transparent 30rem),
-    radial-gradient(ellipse at 90% 88%, #dce1ce 0, transparent 34rem),
-    #e8dfd1;
+    radial-gradient(ellipse at 50% 0%, #29261f 0, transparent 42rem),
+    #11100e;
 }
 .site-shell {
   position: relative;
